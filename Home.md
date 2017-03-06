@@ -7,6 +7,8 @@ It suppports following call types:
 * Signature Request
 * Status Request
 * Receipt Request
+
 Additionally there is low level support for:
 * Registration Request
+
 but not much of helper functions.
